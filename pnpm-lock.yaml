@@ -96,6 +96,9 @@ importers:
       '@types/react':
         specifier: ~19.1.0
         version: 19.1.17
+      dotenv:
+        specifier: ^16.4.5
+        version: 16.4.7
       typescript:
         specifier: ^5.7.2
         version: 5.9.3
